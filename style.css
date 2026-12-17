@@ -1230,6 +1230,14 @@ p {
   font-size: 0.8rem;
 }
 
+.footer-top .footer-identity {
+  max-width: 560px;
+  margin-top: 18px;
+  color: #aaa79f;
+  font-size: 0.72rem;
+  line-height: 1.8;
+}
+
 .footer-links {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
